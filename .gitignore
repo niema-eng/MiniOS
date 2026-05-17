@@ -1,0 +1,8 @@
+bin/
+iso/
+*.o
+*.bin
+*.img
+*.iso
+*.elf
+*.dis
